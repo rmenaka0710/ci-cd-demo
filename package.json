@@ -1,0 +1,1 @@
+{"name":"cicd-demo","version":"1.0.0","private":true,"scripts":{"build":"node --check app.js","test":"node --test"}}
